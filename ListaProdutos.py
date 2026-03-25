@@ -62,3 +62,4 @@ while True:
     elif comando == "5":
         print("Programa encerrado")
         break
+# allloooooo
